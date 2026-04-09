@@ -16,7 +16,7 @@ media/
 
 # Environment variables
 .env
-.env.*
+
 
 # Test and coverage
 .pytest_cache/
